@@ -54,7 +54,7 @@ todo.json
 ### Add a Task
 
 ```bash
-add todo Learn Node.js
+add todo do chores
 ```
 
 ---
@@ -94,7 +94,7 @@ Example Output:
 ```js
 [
   {
-    task: "Learn Node.js",
+    task: "do chores",
     progress: "start"
   }
 ]
@@ -141,7 +141,7 @@ Removes the task with ID `1`.
 ```bash
 create todo
 
-add todo Learn Node.js
+add todo Learn do chores
 add todo Build a Task Manager
 
 listall todo
@@ -170,7 +170,7 @@ Each task is stored as:
 ```json
 {
   "id": 1,
-  "task": "Learn Node.js",
+  "task": "Do chores",
   "progress": "pending",
   "createdAt": "6/22/2026, 10:00:00 AM",
   "updatedAt": "6/22/2026, 10:00:00 AM"
@@ -186,30 +186,21 @@ Task-Manager/
 │
 ├── index.js
 ├── README.md
-└── .gitignore
+
 ```
 
 ---
 
 ## Technologies Used
 
-* Node.js
+* Node.js(18+version recommended)
 * JavaScript (ES Modules)
 * File System (`fs`)
 * Readline (`readline`)
 
 ---
 
-## Future Improvements
 
-* Edit existing tasks
-* Search tasks
-* Sort tasks by status
-* Add task priorities
-* Better error handling
-* Colored terminal output
-
----
 
 ## License
 
